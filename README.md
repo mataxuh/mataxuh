@@ -57,3 +57,6 @@ I use AI coding tools (Claude Code, Codex, GitHub Copilot, Antigravity) and say 
 <!-- Portfolio badge: remove the comment markers and replace YOUR-VERCEL-URL after the Vercel deploy
 [![Portfolio](https://img.shields.io/badge/Portfolio-View-2563EB?logo=vercel&logoColor=white)](https://YOUR-VERCEL-URL)
 -->
+<!-- Portfolio: add the link here after the Vercel deploy -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-View-2563EB?logo=vercel&logoColor=white)](https://under-development-URL)
+
